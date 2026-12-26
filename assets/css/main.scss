@@ -39,3 +39,19 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+// Let the profile and publications use the space beside the author column.
+@media screen and (min-width: 57.8125em) {
+  #main,
+  .masthead__inner-wrap,
+  .page__footer footer {
+    width: 96%;
+    max-width: 1600px;
+  }
+
+  #main > .page,
+  #main > .archive {
+    padding-left: 2.5%;
+    padding-right: 0;
+  }
+}
