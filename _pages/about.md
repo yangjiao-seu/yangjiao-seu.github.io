@@ -17,7 +17,7 @@ redirect_from:
 <h2 id="conference--journal-reviewers">Academic Service</h2>
 <div class="service-grid">
 <div>
-<h3>Conference Reviewer</h3>
+<h3>Conference PC Member or Reviewer</h3>
 <ul>
 <li>NeurIPS (2023, 2024, 2025, 2026)</li>
 <li>ICLR (2024, 2025)</li>
@@ -27,9 +27,6 @@ redirect_from:
 <li>Globecom (2024)</li>
 <li>APATN workshop at ICC (2024)</li>
 <li>AI4TS at IJCAI (2024)</li>
-</ul>
-<h3>Program Committee Member or Reviewer</h3>
-<ul>
 <li>IJCAI (2024)</li>
 <li>AAAI (2025)</li>
 <li>AI4TS workshop at ICDM</li>
