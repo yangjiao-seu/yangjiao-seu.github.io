@@ -3,15 +3,17 @@ layout: single
 title: "Team"
 permalink: /team/
 author_profile: true
-members: []
-# Replace members: [] with the following block, then add one entry per student.
-# Omit photo or website if unavailable. Only use information approved for publication.
-# members:
-#   - name: "Full name"
-#     program: "Ph.D. Student"
-#     research: "Research interests"
-#     website: "https://example.org/"
-#     photo: "/images/student.jpg"
+members:
+  - name: "Xinci Qiu"
+    program: "Incoming Master’s Student"
+    research: "A Decentralized Multilevel Approach to Cooperative Multi-Agent Optimization"
+  - name: "Yixuan Ding"
+    program: "Undergraduate Student"
+    research: "Efficient Distributed Trilevel Optimization and Its Theoretical Analysis"
+  - name: "Shuai Liang"
+    program: "Undergraduate Student"
+    research: "Robust Dataset Distillation via Trilevel Optimization"
+# Optional fields for each student are website and photo.
 ---
 
 <style>
@@ -43,6 +45,10 @@ members: []
 #main .team-people p, #main .team-note {margin:.12rem 0;color:#536575;font-size:.94rem}
 #main .team-people h3 a {text-decoration:none}
 #main .team-people h3 a:hover {text-decoration:underline}
+#main .student-heading {display:flex;flex-wrap:wrap;gap:.08rem .78rem;align-items:baseline}
+#main .student-heading h3 {color:#142f48}
+#main .student-heading span {font-size:.84rem;color:#126966;font-weight:500}
+#main .team-people .project {font-size:.93rem;line-height:1.45;color:#3d5264;margin:.16rem 0 0}
 </style>
 
 <h2 id="faculty">Faculty</h2>
@@ -58,9 +64,11 @@ members: []
 <li>
 {% if member.photo and member.photo != "" %}<img src="{{ member.photo | relative_url | escape }}" alt="" loading="lazy">{% endif %}
 <div>
+<div class="student-heading">
 <h3>{% if member.website and member.website != "" %}<a href="{{ member.website | escape }}">{{ member.name | escape }}</a>{% else %}{{ member.name | escape }}{% endif %}</h3>
-{% if member.program %}<p>{{ member.program | escape }}</p>{% endif %}
-{% if member.research %}<p>{{ member.research | escape }}</p>{% endif %}
+{% if member.program %}<span>{{ member.program | escape }}</span>{% endif %}
+</div>
+{% if member.research %}<p class="project">{{ member.research | escape }}</p>{% endif %}
 </div>
 </li>
 {% endfor %}
