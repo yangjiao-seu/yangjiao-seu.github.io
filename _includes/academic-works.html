@@ -1,0 +1,80 @@
+<style>
+.masthead {border-top:3px solid #153954;border-bottom:1px solid #dce4e9}
+.masthead__inner-wrap {padding-top:.6rem;padding-bottom:.6rem}
+#site-nav .visible-links a {color:#27445b;font-size:.92rem}
+#site-nav .masthead__menu-item--lg a {color:#142f48;font:bold 1.22rem/1.35 Georgia,serif}
+#site-nav .visible-links a:before {background:#16736f}
+#main {color:#263b4c;margin-top:1.65rem}
+#main .author__name {font:bold 1.28rem/1.3 Georgia,serif;color:#142f48}
+#main .author__bio {color:#465d70;margin-top:.18rem}
+#main .author__urls a {color:#145c75}
+#main .page__title, #main .page__content h2 {
+  font:700 1.54rem/1.2 Georgia,"Times New Roman",serif;
+  color:#142f48;letter-spacing:-.018em;clear:both
+}
+#main .page__title {font-size:1.86rem;margin:0 0 .5rem}
+#main .page__content h2 {margin:1.4rem 0 .42rem;border-bottom:1px solid #bcced6;padding:0 0 .28rem;position:relative}
+#main .page__content h2:after {content:"";position:absolute;left:0;bottom:-1px;width:2.65rem;height:2px;background:#137675}
+#main .page__content p {margin:0 0 .55rem;font-size:.97rem;line-height:1.53}
+#main .page__content a {color:#075e75;text-decoration-color:#9dbdc5;text-underline-offset:.14em}
+#main .page__content a:hover, #main .page__content a:focus-visible {color:#0d7770;text-decoration:underline}
+#main .interests strong {color:#153954}
+#main .works {margin:0;padding:0;list-style:none;counter-reset:paper}
+#main .works li {
+  position:relative;counter-increment:paper;padding:.4rem 0 .43rem 2.32rem;
+  margin:0;border-bottom:1px solid #e2e9ed;line-height:1.3;break-inside:avoid
+}
+#main .works li:before {content:"[" counter(paper) "]";position:absolute;top:.51rem;left:0;color:#627787;font:normal .83rem/1.35 Georgia,serif}
+#main .works a {font-size:.97rem;font-weight:600;color:#085771;text-decoration:none;overflow-wrap:anywhere}
+#main .works a:hover, #main .works a:focus-visible {color:#08736e;text-decoration:underline}
+#main .works small {display:block;font-size:.82rem;line-height:1.38;color:#536575;margin-top:.09rem}
+#main .works strong {color:#263b4c}
+#main .works cite {font-style:normal;color:#304c63}
+#main .works cite:before {content:"·";margin:0 .48em;color:#758797}
+#main .works span {display:inline-block;white-space:nowrap;margin-left:.42em;padding:.07em .37em;border:1px solid #cc5258;border-radius:2px;color:#b01823;background:#fff;font:700 .88em/1.16 Arial,sans-serif;letter-spacing:.025em;vertical-align:.055em}
+#main .service-grid {display:grid;grid-template-columns:1fr 1.1fr;gap:.7rem 2rem}
+#main .service-grid h3 {font-size:.95rem;color:#125b65;margin:.37rem 0 .25rem}
+#main .service-grid ul, #main .award-list {padding:0;margin:0;list-style:none}
+#main .service-grid li, #main .award-list li {margin:0;padding:.13rem 0 .13rem .96rem;position:relative;font-size:.88rem;line-height:1.42;break-inside:avoid}
+#main .service-grid li:before, #main .award-list li:before {content:"";position:absolute;left:.08rem;top:.63rem;background:#548789;width:.24rem;height:.24rem;border-radius:50%}
+#main .award-list {columns:2;column-gap:2rem}
+@media (max-width: 48em) {
+  #main .service-grid {grid-template-columns:1fr}
+  #main .award-list {columns:1}
+  #main .works li {padding-left:1.95rem;padding-top:.52rem;padding-bottom:.55rem}
+  #main .works small {font-size:.875rem;margin-top:.17rem}
+  #main .works li:before {top:.64rem}
+  #main .page__title {font-size:1.64rem}
+  #main .page__content h2 {font-size:1.37rem}
+}
+</style>
+<ol class="works" role="list">
+<li><a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/34899013589ef41aea4d7b2f0ef310c1-Paper-Conference.pdf">Distributed Distributionally Robust Optimization with Non-Convex Objectives</a>
+<small><strong>Y. Jiao</strong>, K. Yang, et al.<cite>NeurIPS 2022</cite> <span>CCF-A</span></small></li>
+<li><a href="https://openreview.net/pdf?id=_i0-12XqVJZ">Asynchronous Distributed Bilevel Optimization</a>
+<small><strong>Y. Jiao</strong>, K. Yang, et al.<cite>ICLR 2023</cite> <span>CCF-A</span></small></li>
+<li><a href="https://proceedings.mlr.press/v267/jiao25a.html">DTZO: Distributed Trilevel Zeroth Order Learning with Provable Non-Asymptotic Convergence</a>
+<small><strong>Y. Jiao</strong>, K. Yang, et al.<cite>ICML 2025</cite> <span>CCF-A</span></small></li>
+<li><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/156056">Privacy Meets Hierarchy: Differentially Private Distributed Trilevel Learning</a>
+<small><strong>Y. Jiao</strong>, K. Yang<cite>NeurIPS 2026</cite> <span>CCF-A</span></small></li>
+<li><a href="https://doi.org/10.1109/TON.2026.3756120">Federated Soft Poly-Level Learning Over a Distributed Network With Guaranteed Convergence</a>
+<small><strong>Y. Jiao</strong>, K. Yang, J. Huang<cite>IEEE Transactions on Networking</cite> <span>CCF-A</span></small></li>
+<li><a href="https://ojs.aaai.org/index.php/AAAI/article/view/29190">Provably Convergent Federated Trilevel Learning</a>
+<small><strong>Y. Jiao</strong>, K. Yang, et al.<cite>AAAI 2024</cite> <span>CCF-A</span></small></li>
+<li><a href="https://doi.org/10.1145/3726302.3730058">PR-Attack: Coordinated Prompt-RAG Attacks on Retrieval-Augmented Generation in Large Language Models via Bilevel Optimization</a>
+<small><strong>Y. Jiao</strong>, X. Wang, K. Yang<cite>SIGIR 2025</cite> <span>CCF-A</span></small></li>
+<li><a href="https://doi.org/10.1109/TMC.2025.3602796">Federated Distributionally Robust Optimization with Non-Convex Objectives: Algorithm and Analysis</a>
+<small><strong>Y. Jiao</strong>, K. Yang, et al.<cite>IEEE Transactions on Mobile Computing, 2026</cite> <span>CCF-A</span></small></li>
+<li><a href="https://ieeexplore.ieee.org/abstract/document/9705079">TimeAutoAD: Autonomous Anomaly Detection With Self-Supervised Contrastive Loss for Multivariate Time Series</a>
+<small><strong>Y. Jiao</strong>, K. Yang, et al.<cite>IEEE Transactions on Network Science and Engineering, 2022, 9(3), 1604–1619</cite></small></li>
+<li><a href="https://pubs.aip.org/aip/cha/article-abstract/29/9/093119/341804/Robust-network-structure-reconstruction-based-on?redirectedFrom=fulltext">Robust network structure reconstruction based on Bayesian compressive sensing</a>
+<small>K. Huang, <strong>Y. Jiao</strong>, et al.<cite>Chaos: An Interdisciplinary Journal of Nonlinear Science, 2019, 29(9), 093119</cite></small></li>
+<li><a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/c78d9d035215039ab46e48c281e6a63d-Paper-Conference.pdf">Tri-Level Navigator: LLM-Empowered Tri-Level Learning for Time Series OOD Generalization</a>
+<small>C. Jian, K. Yang, <strong>Y. Jiao</strong><cite>NeurIPS 2024</cite> <span>CCF-A</span></small></li>
+<li><a href="https://arxiv.org/pdf/2312.12863v2.pdf">Federated Learning While Providing Model as a Service: Joint Training and Inference Optimization</a>
+<small>P. Han, <strong>Y. Jiao</strong>, J. Huang, et al.<cite>IEEE INFOCOM 2024</cite> <span>CCF-A</span></small></li>
+<li><a href="https://ieeexplore.ieee.org/abstract/document/10571806">Anomaly Detection in Event-triggered Traffic Time Series via Similarity Learning</a>
+<small>S. Dou, <strong>Y. Jiao</strong>, et al.<cite>IEEE Transactions on Dependable and Secure Computing</cite> <span>CCF-A</span></small></li>
+<li><a href="https://ieeexplore.ieee.org/abstract/document/10906373/">Cellular traffic prediction via byzantine-robust asynchronous federated learning</a>
+<small>H. Ma, K. Yang, <strong>Y. Jiao</strong><cite>IEEE Transactions on Network Science and Engineering</cite></small></li>
+</ol>
