@@ -21,7 +21,8 @@ redirect_from:
 <ul>
 <li>NeurIPS (2023, 2024, 2025, 2026)</li>
 <li>ICLR (2024, 2025)</li>
-<li>ICML (2024, 2025, 2026)</li>
+<li>ICML (2024, 2025, 2026, 2027)</li>
+<li>CVPR (2027)</li>
 <li>AISTATS (2025)</li>
 <li>Globecom (2024)</li>
 <li>APATN workshop at ICC (2024)</li>
