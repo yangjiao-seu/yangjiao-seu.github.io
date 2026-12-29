@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <p>Hi! I’m Yang Jiao, an Assistant Professor at Southeast University. I obtained my Ph.D. degree from Tongji University under the supervision of Prof. <a href="https://scholar.google.com/citations?user=irQuUaYAAAAJ&amp;hl=zh-CN&amp;oi=sra">Kai Yang</a>. Additionally, I was a visiting scholar at Columbia University and CUHK Shenzhen, where I conducted joint academic training under the co-supervision of Prof. <a href="https://www.engineering.columbia.edu/faculty/xiaodong-wang">Xiaodong Wang</a> and Prof. <a href="https://jianwei.cuhk.edu.cn/">Jianwei Huang</a>, respectively.</p>
-<p class="interests"><strong>Research interests</strong> · Network+AI, distributed machine learning, bilevel and trilevel optimization, robust optimization, and LLMs.</p>
+<p class="interests"><strong>Research interests</strong> · Optimization for AI, AI+Networking, and LLMs</p>
 
 <h2 id="published-works">Published Works</h2>
 
@@ -17,7 +17,7 @@ redirect_from:
 <h2 id="conference--journal-reviewers">Academic Service</h2>
 <div class="service-grid">
 <div>
-<h3>Conference PC Member or Reviewer</h3>
+<h3>Conference Program Committee Member or Reviewer</h3>
 <ul>
 <li>NeurIPS (2023, 2024, 2025, 2026)</li>
 <li>ICLR (2024, 2025)</li>
@@ -54,6 +54,7 @@ redirect_from:
 <h2 id="awards">Awards</h2>
 <ul class="award-list">
 <li>National Scholarship for PhD students</li>
+<li>Shanghai Outstanding Graduate (Doctoral Level)</li>
 <li>Outstanding Doctoral Scholarship at Tongji University</li>
 <li>Outstanding Ph.D. Student Short-Term Overseas Research Funding at Tongji University</li>
 <li>Academic Pioneer Nomination Award at Tongji University</li>
