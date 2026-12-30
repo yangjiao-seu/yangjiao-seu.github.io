@@ -7,7 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-<p>Hi! I’m Yang Jiao, an Assistant Professor at Southeast University. I obtained my Ph.D. degree from Tongji University under the supervision of Prof. <a href="https://scholar.google.com/citations?user=irQuUaYAAAAJ&amp;hl=zh-CN&amp;oi=sra">Kai Yang</a>. Additionally, I was a visiting scholar at Columbia University and CUHK Shenzhen, where I conducted joint academic training under the co-supervision of Prof. <a href="https://www.engineering.columbia.edu/faculty/xiaodong-wang">Xiaodong Wang</a> and Prof. <a href="https://jianwei.cuhk.edu.cn/">Jianwei Huang</a>, respectively.</p>
+<style>
+#main .page__content p.profile-intro a {color:inherit;font:inherit;text-decoration:none}
+#main .page__content p.profile-intro a:hover,
+#main .page__content p.profile-intro a:focus-visible {text-decoration:underline}
+</style>
+
+<p class="profile-intro">Hi! I’m Yang Jiao, an Assistant Professor at Southeast University. I obtained my Ph.D. degree from Tongji University under the supervision of Prof. <a href="https://scholar.google.com/citations?user=irQuUaYAAAAJ&amp;hl=zh-CN&amp;oi=sra">Kai Yang</a>. Additionally, I was a visiting scholar at Columbia University and CUHK Shenzhen, where I conducted joint academic training under the co-supervision of Prof. <a href="https://www.engineering.columbia.edu/faculty/xiaodong-wang">Xiaodong Wang</a> and Prof. <a href="https://jianwei.cuhk.edu.cn/">Jianwei Huang</a>, respectively.</p>
 <p class="interests"><strong>Research interests</strong> · Optimization for AI, AI+Networking, and LLMs</p>
 
 <h2 id="published-works">Published Works</h2>
